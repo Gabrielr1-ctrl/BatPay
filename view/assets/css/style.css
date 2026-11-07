@@ -271,19 +271,20 @@ body {
     border-bottom: 1px solid rgba(0, 0, 0, 0.03);
 }
 
-/* Bat Logo simulation */
-.bat-logo-text {
-    font-weight: 900;
-    letter-spacing: -1px;
+.brand-logo {
+    display: block;
+    width: 180px;
+    max-width: 100%;
+    height: auto;
 }
 
-.bat-logo-text .bat {
-    color: var(--bp-purple-dark);
+.landing-navbar .brand-logo {
+    width: 250px;
 }
 
-.bat-logo-text .pay {
-    color: #d6d600;
-    /* Darker yellow for text legibility */
+.auth-sidebar .brand-logo,
+footer .brand-logo {
+    border-radius: 0.5rem;
 }
 
 /* Badges */
