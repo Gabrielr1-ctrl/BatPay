@@ -28,6 +28,8 @@ dependencies {
 	implementation 'org.springframework.security:spring-security-crypto'
 }
 
-tasks.named('test') {
-	useJUnitPlatform()
+tasks.named('processResources') {
+	from('../../view') {
+		into 'static'
+	}
 }

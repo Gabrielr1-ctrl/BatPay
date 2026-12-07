@@ -12,7 +12,7 @@ Abra um terminal em `controller/batpay` e execute:
 
 A API fica em `http://127.0.0.1:8080/api`. O perfil `demo` usa H2 e salva os dados em `.batpay/` dentro do backend. Use dados fictícios. A demonstração tem um espaço compartilhado entre operadores autenticados. Cada operador pode consultar e editar apenas o próprio perfil de usuário.
 
-Para usar as telas existentes, sirva a pasta `view` por HTTP local, por exemplo com o Live Server. Abra pelo endereço `http://127.0.0.1` ou `http://localhost` com a porta do servidor estático. Faça login novamente para iniciar uma sessão. A tela de pagamentos ainda usa dados estáticos. As operações simuladas podem ser demonstradas diretamente pela API.
+Para usar as telas existentes, sirva a pasta `view` por HTTP local, por exemplo com o Live Server. Abra pelo endereço `http://127.0.0.1` ou `http://localhost` com a porta do servidor estático. Faça login novamente para iniciar uma sessão. A tela de pagamentos consulta o histórico da API e também lista cobranças ainda pendentes. As operações simuladas podem ser demonstradas diretamente pela API.
 
 ## Demonstrar o fluxo pela API
 
